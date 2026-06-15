@@ -1,0 +1,939 @@
+{
+  "stations": [
+    {
+      "name": "北京南",
+      "tracks": 8
+    },
+    {
+      "name": "天津西",
+      "tracks": 8
+    },
+    {
+      "name": "德州东",
+      "tracks": 4
+    },
+    {
+      "name": "济南西",
+      "tracks": 6
+    },
+    {
+      "name": "泰安",
+      "tracks": 4
+    },
+    {
+      "name": "临沂北",
+      "tracks": 8
+    },
+    {
+      "name": "南京南",
+      "tracks": 6
+    },
+    {
+      "name": "苏南",
+      "tracks": 4
+    },
+    {
+      "name": "上海虹桥",
+      "tracks": 12
+    }
+  ],
+  "trains": {
+    "G312": {
+      "depot": "CR400BF-0001",
+      "stops": [
+        {
+          "stop": true,
+          "arrive": 995,
+          "duration": 10,
+          "track": 1,
+          "occupation": 10
+        },
+        {
+          "stop": true,
+          "arrive": 830,
+          "duration": 2,
+          "track": 1,
+          "occupation": 2
+        },
+        {
+          "stop": true,
+          "arrive": 701,
+          "duration": 4,
+          "track": 1,
+          "occupation": 4
+        },
+        {
+          "stop": true,
+          "arrive": 527,
+          "duration": 2,
+          "track": 1,
+          "occupation": 2
+        },
+        {
+          "stop": true,
+          "arrive": 405,
+          "duration": 2,
+          "track": 1,
+          "occupation": 2
+        },
+        {
+          "stop": true,
+          "arrive": 0,
+          "duration": 210,
+          "track": 1,
+          "occupation": 210
+        },
+        {
+          "stop": false,
+          "arrive": 0,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 0,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 0,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        }
+      ],
+      "color": "#ff8040"
+    },
+    "G22": {
+      "depot": "CR400AF-0002",
+      "stops": [
+        {
+          "stop": true,
+          "arrive": 1405,
+          "duration": 95,
+          "track": 1,
+          "occupation": 95
+        },
+        {
+          "stop": true,
+          "arrive": 1242,
+          "duration": 10,
+          "track": 1,
+          "occupation": 10
+        },
+        {
+          "stop": true,
+          "arrive": 1134,
+          "duration": 2,
+          "track": 1,
+          "occupation": 2
+        },
+        {
+          "stop": true,
+          "arrive": 910,
+          "duration": 58,
+          "track": 1,
+          "occupation": 58
+        },
+        {
+          "stop": false,
+          "arrive": 0,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": true,
+          "arrive": 675,
+          "duration": 2,
+          "track": 1,
+          "occupation": 2
+        },
+        {
+          "stop": true,
+          "arrive": 502,
+          "duration": 2,
+          "track": 1,
+          "occupation": 2
+        },
+        {
+          "stop": true,
+          "arrive": 360,
+          "duration": 40,
+          "track": 1,
+          "occupation": 40
+        },
+        {
+          "stop": true,
+          "arrive": 240,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        }
+      ],
+      "color": "#ffff00"
+    },
+    "G2": {
+      "depot": "CR400AF-S-0002",
+      "stops": [
+        {
+          "stop": true,
+          "arrive": 570,
+          "duration": 102,
+          "track": 1,
+          "occupation": 102
+        },
+        {
+          "stop": false,
+          "arrive": 460,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 408,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 302,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 279,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 205,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 157,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 117,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": true,
+          "arrive": 0,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        }
+      ],
+      "color": "#e1031e"
+    },
+    "G112": {
+      "depot": "CRH380B-0001",
+      "stops": [
+        {
+          "stop": true,
+          "arrive": 1452,
+          "duration": 3,
+          "track": 1,
+          "occupation": 3
+        },
+        {
+          "stop": true,
+          "arrive": 1200,
+          "duration": 70,
+          "track": 1,
+          "occupation": 70
+        },
+        {
+          "stop": true,
+          "arrive": 1050,
+          "duration": 23,
+          "track": 1,
+          "occupation": 23
+        },
+        {
+          "stop": true,
+          "arrive": 790,
+          "duration": 62,
+          "track": 1,
+          "occupation": 62
+        },
+        {
+          "stop": true,
+          "arrive": 667,
+          "duration": 2,
+          "track": 1,
+          "occupation": 2
+        },
+        {
+          "stop": true,
+          "arrive": 468,
+          "duration": 2,
+          "track": 1,
+          "occupation": 2
+        },
+        {
+          "stop": true,
+          "arrive": 294,
+          "duration": 2,
+          "track": 1,
+          "occupation": 2
+        },
+        {
+          "stop": true,
+          "arrive": 190,
+          "duration": 2,
+          "track": 1,
+          "occupation": 2
+        },
+        {
+          "stop": true,
+          "arrive": 20,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        }
+      ],
+      "color": "#0000ff"
+    },
+    "G3": {
+      "depot": "CR400AF-S-0002",
+      "stops": [
+        {
+          "stop": true,
+          "arrive": 672,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 807,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 856,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 956,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 1000,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 1080,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 1131,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 1161,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": true,
+          "arrive": 1200,
+          "duration": 2400,
+          "track": 1,
+          "occupation": 2400
+        }
+      ],
+      "color": "#eb0214"
+    },
+    "G312/1": {
+      "depot": "CR400BF-0001",
+      "stops": [
+        {
+          "stop": true,
+          "arrive": 1005,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": true,
+          "arrive": 1157,
+          "duration": 3,
+          "track": 1,
+          "occupation": 3
+        },
+        {
+          "stop": true,
+          "arrive": 1295,
+          "duration": 15,
+          "track": 1,
+          "occupation": 15
+        },
+        {
+          "stop": true,
+          "arrive": 1479,
+          "duration": 12,
+          "track": 1,
+          "occupation": 12
+        },
+        {
+          "stop": true,
+          "arrive": 1602,
+          "duration": 128,
+          "track": 1,
+          "occupation": 128
+        },
+        {
+          "stop": true,
+          "arrive": 1860,
+          "duration": 1739,
+          "track": 1,
+          "occupation": 1739
+        },
+        {
+          "stop": false,
+          "arrive": 0,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 0,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 0,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        }
+      ],
+      "color": "#ff8040"
+    },
+    "G112/3": {
+      "depot": "CRH380B-0001",
+      "stops": [
+        {
+          "stop": true,
+          "arrive": 1455,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": true,
+          "arrive": 1627,
+          "duration": 2,
+          "track": 1,
+          "occupation": 2
+        },
+        {
+          "stop": true,
+          "arrive": 1750,
+          "duration": 30,
+          "track": 1,
+          "occupation": 30
+        },
+        {
+          "stop": true,
+          "arrive": 1965,
+          "duration": 10,
+          "track": 1,
+          "occupation": 10
+        },
+        {
+          "stop": true,
+          "arrive": 2095,
+          "duration": 3,
+          "track": 1,
+          "occupation": 3
+        },
+        {
+          "stop": true,
+          "arrive": 2295,
+          "duration": 5,
+          "track": 1,
+          "occupation": 5
+        },
+        {
+          "stop": true,
+          "arrive": 2475,
+          "duration": 4,
+          "track": 1,
+          "occupation": 4
+        },
+        {
+          "stop": true,
+          "arrive": 2601,
+          "duration": 2,
+          "track": 1,
+          "occupation": 2
+        },
+        {
+          "stop": true,
+          "arrive": 2775,
+          "duration": 824,
+          "track": 1,
+          "occupation": 824
+        }
+      ],
+      "color": "#0000ff"
+    },
+    "G21/3": {
+      "depot": "CR400AF-0001",
+      "stops": [
+        {
+          "stop": true,
+          "arrive": 1405,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 1531,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 1581,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 1663,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 1723,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": true,
+          "arrive": 1830,
+          "duration": 1769,
+          "track": 1,
+          "occupation": 1769
+        },
+        {
+          "stop": false,
+          "arrive": 0,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 0,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 0,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        }
+      ],
+      "color": "#00ff80"
+    },
+    "G22/5": {
+      "depot": "CR400AF-0002",
+      "stops": [
+        {
+          "stop": true,
+          "arrive": 1499,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": true,
+          "arrive": 1634,
+          "duration": 35,
+          "track": 1,
+          "occupation": 35
+        },
+        {
+          "stop": false,
+          "arrive": 1761,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 1853,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 1895,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": true,
+          "arrive": 2014,
+          "duration": 11,
+          "track": 1,
+          "occupation": 11
+        },
+        {
+          "stop": false,
+          "arrive": 2133,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 2165,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": true,
+          "arrive": 2237,
+          "duration": 1355,
+          "track": 1,
+          "occupation": 1355
+        }
+      ],
+      "color": "#ffff00"
+    },
+    "G1": {
+      "depot": "CR400AF-S-0001",
+      "stops": [
+        {
+          "stop": true,
+          "arrive": 0,
+          "duration": 0,
+          "track": 3,
+          "occupation": 10
+        },
+        {
+          "stop": false,
+          "arrive": 144,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 205,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 284,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 328,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 408,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 455,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 487,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": true,
+          "arrive": 570,
+          "duration": 103,
+          "track": 9,
+          "occupation": 103
+        }
+      ],
+      "color": "#ff0000"
+    },
+    "G4": {
+      "depot": "CR400AF-S-0001",
+      "stops": [
+        {
+          "stop": true,
+          "arrive": 1240,
+          "duration": 2359,
+          "track": 3,
+          "occupation": 2359
+        },
+        {
+          "stop": false,
+          "arrive": 1140,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 1085,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 965,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 956,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 885,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 835,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 790,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": true,
+          "arrive": 672,
+          "duration": 0,
+          "track": 9,
+          "occupation": 0
+        }
+      ],
+      "color": "#ff0000"
+    },
+    "G21": {
+      "depot": "CR400AF-0001",
+      "stops": [
+        {
+          "stop": false,
+          "arrive": 0,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 0,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 0,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 0,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 0,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": true,
+          "arrive": 0,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 115,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": false,
+          "arrive": 141,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": true,
+          "arrive": 225,
+          "duration": 35,
+          "track": 9,
+          "occupation": 35
+        }
+      ],
+      "color": "#00ff80"
+    },
+    "G21/2": {
+      "depot": "CR400AF-0001",
+      "stops": [
+        {
+          "stop": true,
+          "arrive": 1320,
+          "duration": 85,
+          "track": 2,
+          "occupation": 85
+        },
+        {
+          "stop": true,
+          "arrive": 1066,
+          "duration": 4,
+          "track": 7,
+          "occupation": 4
+        },
+        {
+          "stop": false,
+          "arrive": 0,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": true,
+          "arrive": 828,
+          "duration": 8,
+          "track": 4,
+          "occupation": 8
+        },
+        {
+          "stop": false,
+          "arrive": 759,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": true,
+          "arrive": 600,
+          "duration": 2,
+          "track": 4,
+          "occupation": 2
+        },
+        {
+          "stop": true,
+          "arrive": 445,
+          "duration": 2,
+          "track": 2,
+          "occupation": 2
+        },
+        {
+          "stop": false,
+          "arrive": 394,
+          "duration": 0,
+          "track": 1,
+          "occupation": 0
+        },
+        {
+          "stop": true,
+          "arrive": 260,
+          "duration": 0,
+          "track": 9,
+          "occupation": 0
+        }
+      ],
+      "color": "#00ff80"
+    }
+  }
+}
